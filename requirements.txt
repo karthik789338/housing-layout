@@ -1,0 +1,33 @@
+# Scientific computing
+numpy
+scipy
+pandas
+matplotlib
+seaborn
+
+# Housing and BIM
+ifcopenshell
+shapely
+trimesh
+networkx
+
+# Lighting simulation
+pyradiance
+
+# Optimization and sensitivity analysis
+pymoo
+SALib
+statsmodels
+
+# Configuration and validation
+pyyaml
+pydantic
+pytest
+tqdm
+joblib
+
+# Development and visualization
+jupyterlab
+ipykernel
+plotly
+streamlit
