@@ -1,0 +1,249 @@
+{
+  "layout": "layout_C_turning_corridor",
+  "status": "PASS",
+  "source_ifc": "models/ifc/layout_C_turning_corridor.ifc",
+  "physical_mesh_count": 23,
+  "preview_fixture_count": 3,
+  "gpu": [
+    "NVIDIA L4"
+  ],
+  "max_vertex_error_m": 2.288818352624844e-07,
+  "max_volume_error_m3": 2.3929597172678285e-06,
+  "blend_file": "/home/ubuntu/saferetrofit/models/blender/layout_C_turning_corridor.blend",
+  "images": [
+    "/home/ubuntu/saferetrofit/figures/E00/3d/layout_C_turning_corridor_top.png",
+    "/home/ubuntu/saferetrofit/figures/E00/3d/layout_C_turning_corridor_perspective.png"
+  ],
+  "objects": [
+    {
+      "name": "wall_001",
+      "guid": "2IIsN1KeP5AxR1bDHmMM7A",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.296,
+      "blender_volume_m3": 1.2959999939203257,
+      "volume_error_m3": 6.079674319536821e-09,
+      "vertex_error_m": 4.7683715642676816e-08
+    },
+    {
+      "name": "wall_002",
+      "guid": "1HJf1WNuLD3A6BNxIyGjM7",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.296,
+      "blender_volume_m3": 1.2959999939203257,
+      "volume_error_m3": 6.079674319536821e-09,
+      "vertex_error_m": 4.7683715642676816e-08
+    },
+    {
+      "name": "wall_003",
+      "guid": "1TKyaR_Sf6ku6MQnp7olKn",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.2959999999999998,
+      "blender_volume_m3": 1.2959987869262477,
+      "volume_error_m3": 1.2130737521154344e-06,
+      "vertex_error_m": 5.7220459037665705e-08
+    },
+    {
+      "name": "wall_004",
+      "guid": "3n3bBUn6P4zwTKBGloBXtn",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.45359999999999917,
+      "blender_volume_m3": 0.4535995676994308,
+      "volume_error_m3": 4.3230056839815845e-07,
+      "vertex_error_m": 5.7220459481754915e-08
+    },
+    {
+      "name": "wall_005",
+      "guid": "3G9k$7BJjA688dwDmdWTbt",
+      "vertices": 16,
+      "faces": 28,
+      "ifc_volume_m3": 0.15947999999999737,
+      "blender_volume_m3": 0.15947985042571705,
+      "volume_error_m3": 1.4957428032258413e-07,
+      "vertex_error_m": 9.536743172944284e-08
+    },
+    {
+      "name": "wall_006",
+      "guid": "2mU7wTc7X53fkucCqOHnGm",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.5831999999999994,
+      "blender_volume_m3": 0.5832000952720686,
+      "volume_error_m3": 9.527206923376497e-08,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_007",
+      "guid": "3x8eLv3kzEV8nxs2Hfl$TD",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.4536000000000012,
+      "blender_volume_m3": 0.4535996063232064,
+      "volume_error_m3": 3.9367679482982254e-07,
+      "vertex_error_m": 9.536743172944284e-08
+    },
+    {
+      "name": "wall_008",
+      "guid": "1YyeKAYG1FShvDxRCbdrUw",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.5832000000000012,
+      "blender_volume_m3": 0.5832006746292878,
+      "volume_error_m3": 6.74629286656625e-07,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_009",
+      "guid": "1wQO7XTDTAMQzk7GeOuVqa",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.7775999999999913,
+      "blender_volume_m3": 0.7775992258072262,
+      "volume_error_m3": 7.741927651183644e-07,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_010",
+      "guid": "1lRuKfNQz06PJhm9K9UOTn",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.388800000000003,
+      "blender_volume_m3": 0.3887997287749304,
+      "volume_error_m3": 2.712250725678267e-07,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_011",
+      "guid": "1bsbDVqYjE4BxyyK$8zAcY",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.7776000000000078,
+      "blender_volume_m3": 0.7776023929597251,
+      "volume_error_m3": 2.3929597172678285e-06,
+      "vertex_error_m": 2.288818352624844e-07
+    },
+    {
+      "name": "wall_012",
+      "guid": "2NOoepXrbF58llImTfq2iY",
+      "vertices": 16,
+      "faces": 28,
+      "ifc_volume_m3": 0.15948000000000082,
+      "blender_volume_m3": 0.15948048414231164,
+      "volume_error_m3": 4.841423108248311e-07,
+      "vertex_error_m": 2.288818352624844e-07
+    },
+    {
+      "name": "wall_013",
+      "guid": "1YMOn53vzFT8oo8TYoflbn",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.38879999999999626,
+      "blender_volume_m3": 0.3887999605178796,
+      "volume_error_m3": 3.9482116687139523e-08,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_014",
+      "guid": "2KtFRyvcn25fRknxZptgi$",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.38880000000000303,
+      "blender_volume_m3": 0.3888011964798652,
+      "volume_error_m3": 1.196479862186628e-06,
+      "vertex_error_m": 2.288818352624844e-07
+    },
+    {
+      "name": "wall_015",
+      "guid": "3VKG2ij7TCqx01WAV4byGp",
+      "vertices": 16,
+      "faces": 28,
+      "ifc_volume_m3": 0.15947999999999624,
+      "blender_volume_m3": 0.15947984184265707,
+      "volume_error_m3": 1.5815733916957342e-07,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_016",
+      "guid": "3oivZb_wr1YvM5JZEKEvQR",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.7776000000000032,
+      "blender_volume_m3": 0.7775992644309906,
+      "volume_error_m3": 7.355690125887548e-07,
+      "vertex_error_m": 5.7220459481754915e-08
+    },
+    {
+      "name": "wall_017",
+      "guid": "2LwMEzdIj07wtYO6rzvtdB",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.7775999999999931,
+      "blender_volume_m3": 0.7775992258072209,
+      "volume_error_m3": 7.741927722237918e-07,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "floor_bedroom",
+      "guid": "1QvFfAACz5HuviA0rkpBjm",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 2.4,
+      "blender_volume_m3": 2.400000095367431,
+      "volume_error_m3": 9.536743128535363e-08,
+      "vertex_error_m": 5.960464483090178e-09
+    },
+    {
+      "name": "floor_hall_1",
+      "guid": "0zzzFg6ef0Pec3SSdQ89im",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.32399999999999995,
+      "blender_volume_m3": 0.3240000278949723,
+      "volume_error_m3": 2.7894972332020984e-08,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "floor_hall_2",
+      "guid": "2tH1528fn1cgLEskGCwLRq",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.4319999999999997,
+      "blender_volume_m3": 0.43199994421005017,
+      "volume_error_m3": 5.5789949549023277e-08,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "floor_bathroom",
+      "guid": "0GmTtIpgr0A9uUE$e4$iBi",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.8639999999999995,
+      "blender_volume_m3": 0.8640000171661351,
+      "volume_error_m3": 1.7166135513058123e-08,
+      "vertex_error_m": 1.9073486257070726e-07
+    },
+    {
+      "name": "threshold_d_bed_h1",
+      "guid": "0JmpOirxzBV9KW5irQF1eV",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.0013104000000000032,
+      "blender_volume_m3": 0.0013103987136304693,
+      "volume_error_m3": 1.2863695338961867e-09,
+      "vertex_error_m": 7.629394538355427e-08
+    },
+    {
+      "name": "threshold_d_h2_bath",
+      "guid": "1fANoLe_51g8LZiFN0c0vd",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.0013104000000000449,
+      "blender_volume_m3": 0.001310398541969251,
+      "volume_error_m3": 1.4580307937557546e-09,
+      "vertex_error_m": 1.716613766689079e-07
+    }
+  ]
+}

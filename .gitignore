@@ -1,42 +1,35 @@
-
-# Python
+# Python environments
 .venv/
 venv/
+env/
 __pycache__/
 *.py[cod]
 *.egg-info/
 .pytest_cache/
 .mypy_cache/
+.ruff_cache/
 .ipynb_checkpoints/
 
-# External tools
+# Installed external software
 /tools/
 
-# External datasets
-/data/external/
-/data/processed/
-
-# Generated housing data
-/data/floorplans/*.json
-
-# Generated simulation models
-/models/
-
-# Experimental outputs
-/results/
-/figures/
+# Logs
 /logs/
+*.log
 
-# Large binary files
-*.blend
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
 *.blend1
-*.ifc
-*.oct
-*.pkl
-*.zip
-*.tar.gz
+*.blend2
+*~
 
-# Credentials and environment variables
+# Build artifacts
+/build/
+/dist/
+
+# Credentials and secrets
 .env
 .env.*
 !.env.example
@@ -44,9 +37,13 @@ __pycache__/
 *.key
 credentials.json
 secrets.json
+.ssh/
+.aws/
 
-# IDE and operating system
+# IDE settings
 .vscode/
 .idea/
+
+# Operating system files
 .DS_Store
 Thumbs.db

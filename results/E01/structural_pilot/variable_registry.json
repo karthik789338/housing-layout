@@ -1,0 +1,108 @@
+{
+  "X1": {
+    "name": "corridor minimum clear width (m)",
+    "levels": [
+      0.915,
+      1.05,
+      1.2
+    ],
+    "stage": "E01a: B/C templates only"
+  },
+  "X2": {
+    "name": "minimum modeled doorway opening (m)",
+    "levels": [
+      0.815,
+      0.9,
+      1.0
+    ],
+    "stage": "E01a: synthetic"
+  },
+  "X3": {
+    "name": "maximum vertical threshold height (m)",
+    "levels": [
+      0,
+      0.003,
+      0.006,
+      0.012
+    ],
+    "stage": "E01a: synthetic"
+  },
+  "X4": {
+    "name": "grab-bar configuration",
+    "levels": [
+      "existing",
+      "toilet",
+      "additional"
+    ],
+    "stage": "pending fixture geometry and support model"
+  },
+  "X5": {
+    "name": "target path illuminance (lux)",
+    "levels": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ],
+    "stage": "pending luminaire sizing and Radiance verification"
+  },
+  "X6": {
+    "name": "luminaire spacing (m)",
+    "levels": [
+      0.5,
+      1,
+      2
+    ],
+    "stage": "pending lighting generator"
+  },
+  "X7": {
+    "name": "lighting activation",
+    "levels": [
+      "manual",
+      "motion",
+      "continuous"
+    ],
+    "stage": "pending time-dependent lighting"
+  },
+  "X8": {
+    "name": "edge contrast",
+    "levels": [
+      "none",
+      "moderate",
+      "high"
+    ],
+    "stage": "pending material and visibility model"
+  },
+  "X9": {
+    "name": "floor friction",
+    "levels": null,
+    "stage": "pending measured/material-specific friction distributions"
+  },
+  "X10": {
+    "name": "floor transition",
+    "levels": [
+      "matched",
+      "small",
+      "large"
+    ],
+    "stage": "pending material/height transition model"
+  },
+  "X11": {
+    "name": "rug configuration",
+    "levels": [
+      "existing",
+      "secured",
+      "removed"
+    ],
+    "stage": "pending rug geometry and material model"
+  },
+  "X12": {
+    "name": "underlayment",
+    "levels": [
+      "standard",
+      "impact_absorbing"
+    ],
+    "stage": "pending injury severity model"
+  }
+}

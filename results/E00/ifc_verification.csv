@@ -1,0 +1,5 @@
+layout,room_count,wall_count,door_count,floor_area_m2,route_length_m,wall_collision_length_m,ifc_spaces,ifc_walls,ifc_slabs,ifc_doors,ifc_openings,ifc_thresholds,max_wall_volume_error_m3,ifc_status,ifc_path
+layout_A_direct_access,2,9,1,22.56,4.3,0.0,2,9,2,1,1,1,1.1102230246251565e-16,PASS,models/ifc/layout_A_direct_access.ifc
+layout_B_straight_hall,3,14,2,24.4,6.2,0.0,3,14,3,2,2,2,1.1102230246251565e-16,PASS,models/ifc/layout_B_straight_hall.ifc
+layout_C_turning_corridor,4,17,3,26.80000000000001,7.839007382600902,0.0,4,17,4,3,3,2,1.1102230246251565e-16,PASS,models/ifc/layout_C_turning_corridor.ifc
+layout_D_through_closet,3,14,2,24.159999999999997,5.5,0.0,3,14,3,2,2,2,1.1102230246251565e-16,PASS,models/ifc/layout_D_through_closet.ifc

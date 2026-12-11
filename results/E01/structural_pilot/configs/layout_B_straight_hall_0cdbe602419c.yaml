@@ -1,0 +1,53 @@
+name: layout_B_straight_hall_0cdbe602419c
+units: m
+spaces:
+- name: bedroom
+  type: bedroom
+  x: 0.0
+  y: 0.0
+  w: 4.0
+  h: 4.0
+- name: hall
+  type: hall
+  x: 4.0
+  y: 1.4
+  w: 2.2
+  h: 1.2
+- name: bathroom
+  type: bathroom
+  x: 6.2
+  y: 0.8
+  w: 2.4
+  h: 2.4
+doors:
+- name: d_bed_hall
+  a: bedroom
+  b: hall
+  width: 0.91
+  threshold_m: 0.003
+  center:
+  - 4.0
+  - 2.0
+  orientation: vertical
+- name: d_hall_bath
+  a: hall
+  b: bathroom
+  width: 0.91
+  threshold_m: 0.003
+  center:
+  - 6.2
+  - 2.0
+  orientation: vertical
+anchors:
+  bed:
+  - 1.2
+  - 2.0
+  toilet_zone:
+  - 7.4
+  - 2.0
+  sink_zone:
+  - 7.3
+  - 1.2
+route:
+  start_anchor: bed
+  end_anchor: toilet_zone

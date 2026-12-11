@@ -1,0 +1,43 @@
+{
+  "scene_id": "layout_B_straight_hall_3421ea422e77_existing_large_existing_s2_high",
+  "source_positions": [
+    {
+      "x_m": 1.2,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.0
+    },
+    {
+      "x_m": 2.75,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 1.55
+    },
+    {
+      "x_m": 4.3,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 3.1
+    },
+    {
+      "x_m": 5.8500000000000005,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 4.65
+    },
+    {
+      "x_m": 7.4,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 6.2
+    }
+  ],
+  "source_radius_m": 0.05,
+  "reference_flux_lm": 100.0,
+  "feature_reflectance": 0.05,
+  "activation_delays_s": {
+    "manual": 2.0,
+    "motion": 0.5,
+    "continuous": 0.0
+  }
+}

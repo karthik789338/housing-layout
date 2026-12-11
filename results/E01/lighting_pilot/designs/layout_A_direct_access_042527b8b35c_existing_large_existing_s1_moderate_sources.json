@@ -1,0 +1,49 @@
+{
+  "scene_id": "layout_A_direct_access_042527b8b35c_existing_large_existing_s1_moderate",
+  "source_positions": [
+    {
+      "x_m": 1.2,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.0
+    },
+    {
+      "x_m": 2.06,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.86
+    },
+    {
+      "x_m": 2.92,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 1.72
+    },
+    {
+      "x_m": 3.7800000000000002,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 2.58
+    },
+    {
+      "x_m": 4.64,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 3.44
+    },
+    {
+      "x_m": 5.5,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 4.3
+    }
+  ],
+  "source_radius_m": 0.05,
+  "reference_flux_lm": 100.0,
+  "feature_reflectance": 0.15,
+  "activation_delays_s": {
+    "manual": 2.0,
+    "motion": 0.5,
+    "continuous": 0.0
+  }
+}

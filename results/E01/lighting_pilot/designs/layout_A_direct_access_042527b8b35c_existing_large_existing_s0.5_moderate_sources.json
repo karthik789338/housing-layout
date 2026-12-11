@@ -1,0 +1,73 @@
+{
+  "scene_id": "layout_A_direct_access_042527b8b35c_existing_large_existing_s0.5_moderate",
+  "source_positions": [
+    {
+      "x_m": 1.2,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.0
+    },
+    {
+      "x_m": 1.6777777777777776,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.47777777777777775
+    },
+    {
+      "x_m": 2.1555555555555554,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.9555555555555555
+    },
+    {
+      "x_m": 2.633333333333333,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 1.4333333333333331
+    },
+    {
+      "x_m": 3.1111111111111107,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 1.911111111111111
+    },
+    {
+      "x_m": 3.5888888888888886,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 2.388888888888889
+    },
+    {
+      "x_m": 4.066666666666666,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 2.8666666666666663
+    },
+    {
+      "x_m": 4.544444444444443,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 3.344444444444444
+    },
+    {
+      "x_m": 5.022222222222222,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 3.822222222222222
+    },
+    {
+      "x_m": 5.5,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 4.3
+    }
+  ],
+  "source_radius_m": 0.05,
+  "reference_flux_lm": 100.0,
+  "feature_reflectance": 0.15,
+  "activation_delays_s": {
+    "manual": 2.0,
+    "motion": 0.5,
+    "continuous": 0.0
+  }
+}

@@ -1,0 +1,5 @@
+layout,physical_meshes,preview_fixtures,vertex_error_m,volume_error_m3,gpu,render_count,status
+layout_A_direct_access,12,3,2.2888183615066282e-07,1.699934140564352e-06,NVIDIA L4,2,PASS
+layout_B_straight_hall,19,3,3.8146972691777137e-07,1.2130737521154344e-06,NVIDIA L4,2,PASS
+layout_C_turning_corridor,23,3,2.288818352624844e-07,2.3929597172678285e-06,NVIDIA L4,2,PASS
+layout_D_through_closet,19,3,1.5258789076710855e-07,1.2130737521154344e-06,NVIDIA L4,2,PASS

@@ -1,0 +1,61 @@
+{
+  "scene_id": "layout_B_straight_hall_3421ea422e77_existing_large_existing_s1_moderate",
+  "source_positions": [
+    {
+      "x_m": 1.2,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.0
+    },
+    {
+      "x_m": 2.085714285714286,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.8857142857142858
+    },
+    {
+      "x_m": 2.9714285714285715,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 1.7714285714285716
+    },
+    {
+      "x_m": 3.8571428571428577,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 2.6571428571428575
+    },
+    {
+      "x_m": 4.742857142857144,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 3.542857142857143
+    },
+    {
+      "x_m": 5.628571428571429,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 4.428571428571429
+    },
+    {
+      "x_m": 6.514285714285715,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 5.314285714285715
+    },
+    {
+      "x_m": 7.4,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 6.2
+    }
+  ],
+  "source_radius_m": 0.05,
+  "reference_flux_lm": 100.0,
+  "feature_reflectance": 0.15,
+  "activation_delays_s": {
+    "manual": 2.0,
+    "motion": 0.5,
+    "continuous": 0.0
+  }
+}

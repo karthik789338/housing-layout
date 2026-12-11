@@ -1,0 +1,208 @@
+{
+  "layout": "resplan_11004",
+  "status": "PASS",
+  "source_ifc": "results/datasets/resplan_3d_pilot/ifc/resplan_11004.ifc",
+  "physical_mesh_count": 19,
+  "gpu": [
+    "NVIDIA L4"
+  ],
+  "images": [
+    "/home/ubuntu/saferetrofit/results/datasets/resplan_3d_pilot/figures/resplan_11004_top.png",
+    "/home/ubuntu/saferetrofit/results/datasets/resplan_3d_pilot/figures/resplan_11004_perspective.png"
+  ],
+  "blend_file": "/home/ubuntu/saferetrofit/results/datasets/resplan_3d_pilot/blender/resplan_11004.blend",
+  "max_vertex_error_m": 5.60675580629777e-07,
+  "max_volume_error_m3": 1.2538143121076928e-05,
+  "objects": [
+    {
+      "name": "floor_0",
+      "guid": "1eOoOZqqD0dvxfMVpYogLE",
+      "vertices": 206,
+      "faces": 408,
+      "ifc_volume_m3": 31.59936452339396,
+      "blender_volume_m3": 31.599364481006077,
+      "volume_error_m3": 4.238788164911966e-08,
+      "vertex_error_m": 5.60675580629777e-07
+    },
+    {
+      "name": "wall_0",
+      "guid": "3vaab8HWbC5QTX4y5vAdnp",
+      "vertices": 12,
+      "faces": 20,
+      "ifc_volume_m3": 4.424727027194463,
+      "blender_volume_m3": 4.4247272741711,
+      "volume_error_m3": 2.4697663647543777e-07,
+      "vertex_error_m": 4.6436597855858963e-07
+    },
+    {
+      "name": "wall_1",
+      "guid": "1d3xojPET6zeGset655j5y",
+      "vertices": 32,
+      "faces": 60,
+      "ifc_volume_m3": 21.66463855638758,
+      "blender_volume_m3": 21.66463654381281,
+      "volume_error_m3": 2.012574768173181e-06,
+      "vertex_error_m": 4.2527134525016663e-07
+    },
+    {
+      "name": "wall_2",
+      "guid": "3E1phuwar4o9gAXkM$Uf5J",
+      "vertices": 20,
+      "faces": 36,
+      "ifc_volume_m3": 6.425952114182851,
+      "blender_volume_m3": 6.425948354685292,
+      "volume_error_m3": 3.7594975594856805e-06,
+      "vertex_error_m": 4.6436597855858963e-07
+    },
+    {
+      "name": "wall_3",
+      "guid": "02QDZHJw96i8m$DuNuZO7D",
+      "vertices": 12,
+      "faces": 20,
+      "ifc_volume_m3": 1.3035502860199404,
+      "blender_volume_m3": 1.3035529878131578,
+      "volume_error_m3": 2.701793217374515e-06,
+      "vertex_error_m": 4.2527134525016663e-07
+    },
+    {
+      "name": "wall_4",
+      "guid": "2ReDlA5bD35fIBnKj_Yhee",
+      "vertices": 40,
+      "faces": 76,
+      "ifc_volume_m3": 16.376997959574304,
+      "blender_volume_m3": 16.377010497717425,
+      "volume_error_m3": 1.2538143121076928e-05,
+      "vertex_error_m": 5.60675580629777e-07
+    },
+    {
+      "name": "wall_5",
+      "guid": "3lrHqYJEn3hQJoA6s2iLQb",
+      "vertices": 24,
+      "faces": 44,
+      "ifc_volume_m3": 10.153004340408817,
+      "blender_volume_m3": 10.152998013077806,
+      "volume_error_m3": 6.327331011135584e-06,
+      "vertex_error_m": 4.663207064936614e-07
+    },
+    {
+      "name": "wall_6",
+      "guid": "231EeeeVrBwvCAqYXB8AKF",
+      "vertices": 12,
+      "faces": 20,
+      "ifc_volume_m3": 3.1578964675412036,
+      "blender_volume_m3": 3.1578942779635564,
+      "volume_error_m3": 2.18957764719363e-06,
+      "vertex_error_m": 4.653433407497687e-07
+    },
+    {
+      "name": "wall_7",
+      "guid": "0SkEKmxtv4Uw2Sn8ncRDY3",
+      "vertices": 28,
+      "faces": 52,
+      "ifc_volume_m3": 7.23378609425145,
+      "blender_volume_m3": 7.2337828882910955,
+      "volume_error_m3": 3.2059603540801618e-06,
+      "vertex_error_m": 4.653433407497687e-07
+    },
+    {
+      "name": "wall_8",
+      "guid": "19Tt0tow17kQgVKPwS5itj",
+      "vertices": 12,
+      "faces": 20,
+      "ifc_volume_m3": 1.5605883705871961,
+      "blender_volume_m3": 1.5605868790940747,
+      "volume_error_m3": 1.4914931214526916e-06,
+      "vertex_error_m": 4.653433407497687e-07
+    },
+    {
+      "name": "window_0",
+      "guid": "14Hp0avVrBZgTApP6UwP81",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.3586298755700454,
+      "blender_volume_m3": 1.358629302033445,
+      "volume_error_m3": 5.735366004344655e-07,
+      "vertex_error_m": 4.6436597855858963e-07
+    },
+    {
+      "name": "window_1",
+      "guid": "0bwqdcX31EBPa9YKq8IL_8",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.5055087810370937,
+      "blender_volume_m3": 1.5055131757166735,
+      "volume_error_m3": 4.394679579799998e-06,
+      "vertex_error_m": 4.2527134525016663e-07
+    },
+    {
+      "name": "window_2",
+      "guid": "05k1V3ZNrFXOqlG7t$33Jk",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.3769897387534331,
+      "blender_volume_m3": 1.3769888576939309,
+      "volume_error_m3": 8.810595022445966e-07,
+      "vertex_error_m": 4.6436597855858963e-07
+    },
+    {
+      "name": "window_3",
+      "guid": "1oW1jPJVXFJB3LQuDpF9Oc",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.5324360323180034,
+      "blender_volume_m3": 0.532436381144511,
+      "volume_error_m3": 3.488265075679564e-07,
+      "vertex_error_m": 2.0335069805810235e-07
+    },
+    {
+      "name": "window_4",
+      "guid": "2XS5xtTUr8NP7cMeF7tsdH",
+      "vertices": 12,
+      "faces": 20,
+      "ifc_volume_m3": 2.2582631715556096,
+      "blender_volume_m3": 2.258261966055309,
+      "volume_error_m3": 1.20550030047184e-06,
+      "vertex_error_m": 4.653433407497687e-07
+    },
+    {
+      "name": "window_5",
+      "guid": "3oDZjCwe935PzwTWYtIcZm",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.5324360323180025,
+      "blender_volume_m3": 0.5324359169943627,
+      "volume_error_m3": 1.153236398598878e-07,
+      "vertex_error_m": 4.653433407497687e-07
+    },
+    {
+      "name": "window_6",
+      "guid": "0Qk1jBJIv4Aul2nwwc2aXs",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.4957163059511913,
+      "blender_volume_m3": 0.4957161014461724,
+      "volume_error_m3": 2.0450501891922102e-07,
+      "vertex_error_m": 4.653433407497687e-07
+    },
+    {
+      "name": "window_7",
+      "guid": "2PLrL70l5Fsfj9ctCqPV8X",
+      "vertices": 14,
+      "faces": 24,
+      "ifc_volume_m3": 2.1481039924553924,
+      "blender_volume_m3": 2.1481028715243373,
+      "volume_error_m3": 1.1209310550874818e-06,
+      "vertex_error_m": 4.653433407497687e-07
+    },
+    {
+      "name": "front_door_0",
+      "guid": "043BJYYF9E9el9xEWjyIe1",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.8812734328022032,
+      "blender_volume_m3": 0.881273524495859,
+      "volume_error_m3": 9.169365589034584e-08,
+      "vertex_error_m": 4.580130976705732e-07
+    }
+  ]
+}

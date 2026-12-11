@@ -1,0 +1,139 @@
+{
+  "layout": "layout_A_direct_access",
+  "status": "PASS",
+  "source_ifc": "models/ifc/layout_A_direct_access.ifc",
+  "physical_mesh_count": 12,
+  "preview_fixture_count": 3,
+  "gpu": [
+    "NVIDIA L4"
+  ],
+  "max_vertex_error_m": 2.2888183615066282e-07,
+  "max_volume_error_m3": 1.699934140564352e-06,
+  "blend_file": "/home/ubuntu/saferetrofit/models/blender/layout_A_direct_access.blend",
+  "images": [
+    "/home/ubuntu/saferetrofit/figures/E00/3d/layout_A_direct_access_top.png",
+    "/home/ubuntu/saferetrofit/figures/E00/3d/layout_A_direct_access_perspective.png"
+  ],
+  "objects": [
+    {
+      "name": "wall_001",
+      "guid": "07ckzdL8bDex6aSmQFFtPr",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.296,
+      "blender_volume_m3": 1.2959999939203257,
+      "volume_error_m3": 6.079674319536821e-09,
+      "vertex_error_m": 4.7683715642676816e-08
+    },
+    {
+      "name": "wall_002",
+      "guid": "0gFOR2tvfD3wU_yooaNIAg",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.3608,
+      "blender_volume_m3": 1.3607999318182469,
+      "volume_error_m3": 6.818175313227925e-08,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_003",
+      "guid": "1TkTSHvcvBB8dcPmz810mF",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 1.360799999999998,
+      "blender_volume_m3": 1.360798664474515,
+      "volume_error_m3": 1.335525483092681e-06,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_004",
+      "guid": "38BaOnjU93ABPUghLDuw9Y",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.25919999999999965,
+      "blender_volume_m3": 0.2592007912159214,
+      "volume_error_m3": 7.912159217249304e-07,
+      "vertex_error_m": 2.2888183615066282e-07
+    },
+    {
+      "name": "wall_005",
+      "guid": "310a5OoqL9iQ81tx4qUWD4",
+      "vertices": 16,
+      "faces": 28,
+      "ifc_volume_m3": 0.5482799999999988,
+      "blender_volume_m3": 0.5482816999341393,
+      "volume_error_m3": 1.699934140564352e-06,
+      "vertex_error_m": 2.2888183615066282e-07
+    },
+    {
+      "name": "wall_006",
+      "guid": "04FMvoKxn2oAnTwffcH$sx",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.7775999999999978,
+      "blender_volume_m3": 0.7776000755310075,
+      "volume_error_m3": 7.553100966894988e-08,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_007",
+      "guid": "3T3PUUMe52iQMLb2IjVu4h",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.25920000000000715,
+      "blender_volume_m3": 0.2592007719039603,
+      "volume_error_m3": 7.719039531450811e-07,
+      "vertex_error_m": 2.2888183615066282e-07
+    },
+    {
+      "name": "wall_008",
+      "guid": "1csIs0VIL9d9I016TNjCr8",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.7775999999999996,
+      "blender_volume_m3": 0.7775993030547688,
+      "volume_error_m3": 6.969452308602797e-07,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "wall_009",
+      "guid": "3BVHKKdZfEjh0AKYluZxRo",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.7776000000000055,
+      "blender_volume_m3": 0.7775992837428831,
+      "volume_error_m3": 7.162571223906511e-07,
+      "vertex_error_m": 1.5258788987893013e-07
+    },
+    {
+      "name": "floor_bedroom",
+      "guid": "0sKuYQEEv6ZBeCD4F0e5cy",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 2.52,
+      "blender_volume_m3": 2.5199999856948803,
+      "volume_error_m3": 1.4305119755420037e-08,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "floor_bathroom",
+      "guid": "2RTf9M5RDAJwyKFtcCKa6n",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.8640000000000001,
+      "blender_volume_m3": 0.8640000815391562,
+      "volume_error_m3": 8.153915609376838e-08,
+      "vertex_error_m": 1.9073486345888568e-07
+    },
+    {
+      "name": "threshold_d_bed_bath",
+      "guid": "21SlbCU1P1JA2PlvPf6oTE",
+      "vertices": 8,
+      "faces": 12,
+      "ifc_volume_m3": 0.0013104000000000032,
+      "blender_volume_m3": 0.0013104039206920898,
+      "volume_error_m3": 3.920692086527983e-09,
+      "vertex_error_m": 2.2888183615066282e-07
+    }
+  ]
+}

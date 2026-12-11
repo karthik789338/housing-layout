@@ -1,0 +1,20 @@
+{
+  "structural_candidates": 4,
+  "expected_scene_families": 36,
+  "scene_status": {
+    "PASS": 36
+  },
+  "expected_designs": 540,
+  "generated_designs": 540,
+  "target_status": {
+    "ATTAINED": 540
+  },
+  "max_check_mean_relative_error": 0.0023352353023263113,
+  "max_check_normalized_rmse": 0.013273633144698819,
+  "fixture_scenario": {
+    "grab": "existing",
+    "transition": "large",
+    "rug": "existing"
+  },
+  "assumptions": "Synthetic only; one fixture scenario per run; ceiling-projected idealized disks, equal flux per source; max 1000 lm each; contrast is whole raised-feature reflectance, not measured edge luminance; 2 ambient bounces; dark start with deterministic all-source activation delay; outbound only; four targets estimated by linear scaling, 10 lux independently retraced; no glare, clinical risk, electrical feasibility or field validation."
+}

@@ -1,0 +1,22 @@
+{
+  "selected": 50,
+  "fine_status": {
+    "GRID_LIMIT": 43,
+    "PASS": 6,
+    "DISCONNECTED": 1
+  },
+  "coarse_status": {
+    "GRID_LIMIT": 43,
+    "PASS": 6,
+    "DISCONNECTED": 1
+  },
+  "resolution_disagreements": 0,
+  "paired_length_change_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

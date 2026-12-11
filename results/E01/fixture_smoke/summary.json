@@ -1,0 +1,30 @@
+{
+  "structural_candidates": 4,
+  "route_cases": 12,
+  "route_status": {
+    "PASS": 12
+  },
+  "empty_route_status": {
+    "PASS": 12
+  },
+  "floor_fixture_designs": 108,
+  "design_status": {
+    "PASS": 108
+  },
+  "by_layout": {
+    "layout_A_direct_access": {
+      "PASS": 3
+    },
+    "layout_B_straight_hall": {
+      "PASS": 3
+    },
+    "layout_C_turning_corridor": {
+      "PASS": 3
+    },
+    "layout_D_through_closet": {
+      "PASS": 3
+    }
+  },
+  "radius_m": 0.2,
+  "limitations": "Synthetic fixtures and floor heights assumed; bar backing geometric only; no clinical reach/strength/compliance; no installed furniture observations; floor features traversable, not hard barriers; no friction, risk, cost, IFC or Radiance retrofit export yet; ResPlan read-only."
+}

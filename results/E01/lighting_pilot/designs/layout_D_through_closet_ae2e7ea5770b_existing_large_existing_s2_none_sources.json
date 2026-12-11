@@ -1,0 +1,37 @@
+{
+  "scene_id": "layout_D_through_closet_ae2e7ea5770b_existing_large_existing_s2_none",
+  "source_positions": [
+    {
+      "x_m": 1.2,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 0.0
+    },
+    {
+      "x_m": 3.033333333333333,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 1.8333333333333333
+    },
+    {
+      "x_m": 4.866666666666666,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 3.6666666666666665
+    },
+    {
+      "x_m": 6.7,
+      "y_m": 2.0,
+      "z_m": 2.5,
+      "arc_distance_m": 5.5
+    }
+  ],
+  "source_radius_m": 0.05,
+  "reference_flux_lm": 100.0,
+  "feature_reflectance": 0.3,
+  "activation_delays_s": {
+    "manual": 2.0,
+    "motion": 0.5,
+    "continuous": 0.0
+  }
+}

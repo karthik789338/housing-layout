@@ -1,0 +1,51 @@
+{
+  "selected": 50,
+  "scale_method": "listed_gross_area_over_gross_polygon_union",
+  "scale_multiplier": 1.05,
+  "fine_status": {
+    "PASS": 45,
+    "GEOMETRY_REJECTED": 5
+  },
+  "coarse_status": {
+    "PASS": 45,
+    "GEOMETRY_REJECTED": 5
+  },
+  "resolution_disagreements": 0,
+  "old_to_new_fine_status": {
+    "GRID_LIMIT -> PASS": 41,
+    "PASS -> PASS": 4,
+    "PASS -> GEOMETRY_REJECTED": 2,
+    "GRID_LIMIT -> GEOMETRY_REJECTED": 2,
+    "DISCONNECTED -> GEOMETRY_REJECTED": 1
+  },
+  "scale_statistics": {
+    "count": 45,
+    "min": 0.03431201246356616,
+    "median": 0.05178568952676027,
+    "max": 0.0797549573906165
+  },
+  "wall_depth_m": {
+    "count": 45,
+    "min": 0.14916014474727632,
+    "median": 0.21591430260459296,
+    "max": 0.2921596415493804
+  },
+  "fine_route_length_m": {
+    "count": 45,
+    "min": 2.3828477162633654,
+    "median": 5.388147451565622,
+    "max": 12.174880721424262
+  },
+  "fine_component_grid_cells": {
+    "count": 45,
+    "min": 19505.0,
+    "median": 45888.0,
+    "max": 128860.0
+  },
+  "paired_length_change_pct": {
+    "count": 45,
+    "min": -0.8416538643380466,
+    "median": 0.11306007267078794,
+    "max": 1.1700469003044878
+  }
+}

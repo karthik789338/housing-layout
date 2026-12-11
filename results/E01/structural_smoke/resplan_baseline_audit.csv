@@ -1,0 +1,11 @@
+plan_id,status,reason,route_length_m,route_min_radial_clearance_m,route_intersected_accepted_door_polygons,route_width_rule,door_clear_width_rule,threshold_rule
+8843,EXCLUDED,IFC or Blender not verified,,,,,,
+2496,EXCLUDED,IFC or Blender not verified,,,,,,
+6206,MEASURED_PROXY,"Estimated metric geometry; no door leaves, threshold heights or continuous width measurement",11.395534397461523,0.20424758511114788,3.0,UNKNOWN,UNKNOWN,UNKNOWN
+3873,MEASURED_PROXY,"Estimated metric geometry; no door leaves, threshold heights or continuous width measurement",5.757681042451195,0.20877449135877213,1.0,UNKNOWN,UNKNOWN,UNKNOWN
+11004,MEASURED_PROXY,"Estimated metric geometry; no door leaves, threshold heights or continuous width measurement",9.607762124785594,0.2023691436367869,2.0,UNKNOWN,UNKNOWN,UNKNOWN
+11067,MEASURED_PROXY,"Estimated metric geometry; no door leaves, threshold heights or continuous width measurement",10.724439523675684,0.21567800347352237,3.0,UNKNOWN,UNKNOWN,UNKNOWN
+11194,MEASURED_PROXY,"Estimated metric geometry; no door leaves, threshold heights or continuous width measurement",8.844027844456415,0.21553912921478746,2.0,UNKNOWN,UNKNOWN,UNKNOWN
+221,EXCLUDED,IFC or Blender not verified,,,,,,
+14120,MEASURED_PROXY,"Estimated metric geometry; no door leaves, threshold heights or continuous width measurement",6.418517451262791,0.20684081580399258,2.0,UNKNOWN,UNKNOWN,UNKNOWN
+3027,MEASURED_PROXY,"Estimated metric geometry; no door leaves, threshold heights or continuous width measurement",3.1519402765730513,0.21133862495412495,1.0,UNKNOWN,UNKNOWN,UNKNOWN

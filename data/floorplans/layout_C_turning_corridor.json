@@ -1,0 +1,136 @@
+{
+  "layout": {
+    "name": "layout_C_turning_corridor",
+    "units": "m",
+    "spaces": [
+      {
+        "name": "bedroom",
+        "type": "bedroom",
+        "x": 0.0,
+        "y": 0.0,
+        "w": 4.0,
+        "h": 4.0
+      },
+      {
+        "name": "hall_1",
+        "type": "corridor",
+        "x": 4.0,
+        "y": 1.4,
+        "w": 1.8,
+        "h": 1.2
+      },
+      {
+        "name": "hall_2",
+        "type": "corridor",
+        "x": 5.8,
+        "y": 1.4,
+        "w": 1.2,
+        "h": 2.4
+      },
+      {
+        "name": "bathroom",
+        "type": "bathroom",
+        "x": 4.6,
+        "y": 3.8,
+        "w": 2.4,
+        "h": 2.4
+      }
+    ],
+    "doors": [
+      {
+        "name": "d_bed_h1",
+        "a": "bedroom",
+        "b": "hall_1",
+        "width": 0.91,
+        "threshold_m": 0.012,
+        "center": [
+          4.0,
+          2.0
+        ],
+        "orientation": "vertical"
+      },
+      {
+        "name": "d_h1_h2",
+        "a": "hall_1",
+        "b": "hall_2",
+        "width": 0.91,
+        "threshold_m": 0.0,
+        "center": [
+          5.8,
+          2.0
+        ],
+        "orientation": "vertical"
+      },
+      {
+        "name": "d_h2_bath",
+        "a": "hall_2",
+        "b": "bathroom",
+        "width": 0.91,
+        "threshold_m": 0.012,
+        "center": [
+          6.4,
+          3.8
+        ],
+        "orientation": "horizontal"
+      }
+    ],
+    "anchors": {
+      "bed": [
+        1.2,
+        2.0
+      ],
+      "toilet_zone": [
+        5.8,
+        5.0
+      ],
+      "sink_zone": [
+        5.2,
+        4.2
+      ]
+    },
+    "route": {
+      "start_anchor": "bed",
+      "end_anchor": "toilet_zone"
+    }
+  },
+  "route": {
+    "start_anchor": "bed",
+    "end_anchor": "toilet_zone",
+    "start_space": "bedroom",
+    "end_space": "bathroom",
+    "space_path": [
+      "bedroom",
+      "hall_1",
+      "hall_2",
+      "bathroom"
+    ],
+    "door_path": [
+      "d_bed_h1",
+      "d_h1_h2",
+      "d_h2_bath"
+    ],
+    "waypoints": [
+      [
+        1.2,
+        2.0
+      ],
+      [
+        4.0,
+        2.0
+      ],
+      [
+        5.8,
+        2.0
+      ],
+      [
+        6.4,
+        3.8
+      ],
+      [
+        5.8,
+        5.0
+      ]
+    ],
+    "length_m": 7.839007382600902
+  }
+}

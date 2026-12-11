@@ -1,0 +1,38 @@
+name: layout_A_direct_access_1a947d8004a8
+units: m
+spaces:
+- name: bedroom
+  type: bedroom
+  x: 0.0
+  y: 0.0
+  w: 4.2
+  h: 4.0
+- name: bathroom
+  type: bathroom
+  x: 4.2
+  y: 0.8
+  w: 2.4
+  h: 2.4
+doors:
+- name: d_bed_bath
+  a: bedroom
+  b: bathroom
+  width: 1.0
+  threshold_m: 0.012
+  center:
+  - 4.2
+  - 2.0
+  orientation: vertical
+anchors:
+  bed:
+  - 1.2
+  - 2.0
+  toilet_zone:
+  - 5.5
+  - 2.0
+  sink_zone:
+  - 5.4
+  - 1.2
+route:
+  start_anchor: bed
+  end_anchor: toilet_zone

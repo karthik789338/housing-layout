@@ -1,0 +1,32 @@
+{
+  "requested_designs": 200,
+  "unique_candidates": 48,
+  "request_target_status": {
+    "ATTAINED_MODELED_TARGETS": 200
+  },
+  "candidate_status": {
+    "PASS": 48
+  },
+  "ifc_status": {
+    "PASS": 48
+  },
+  "by_layout": {
+    "layout_A_direct_access": {
+      "PASS": 8
+    },
+    "layout_B_straight_hall": {
+      "PASS": 16
+    },
+    "layout_C_turning_corridor": {
+      "PASS": 16
+    },
+    "layout_D_through_closet": {
+      "PASS": 8
+    }
+  },
+  "real_baseline_status": {
+    "MEASURED_PROXY": 7,
+    "EXCLUDED": 3
+  },
+  "limitations": "Structural synthetic templates only; X1 may expand exterior envelope; no structural feasibility, full compliance, installed door hardware, furnishing or clinical verification; X4-X12 registry only; real plans read-only."
+}
