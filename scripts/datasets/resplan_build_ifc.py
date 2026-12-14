@@ -179,7 +179,7 @@ def self_test():
     with tempfile.TemporaryDirectory() as d:
         path=Path(d)/'1.geojson';path.write_text(json.dumps(dict(properties=props,features=[dict(properties=p,geometry=mapping(g)) for p,g in feats])))
         m=load_plan(path); assert select({1:m},1)==[1]
-        if __import__('importlib').util.find_spec('ifcopenshell'):
+        if __import__('importlib.util', fromlist=['find_spec']).find_spec('ifcopenshell'):
             meshes,report=create_ifc(m,Path(d)/'test.ifc');assert report['ifc_spaces']==2 and meshes
             print('[PASS] IFC roundtrip, nonrectangular floor, polygon hole, geometry comparison')
         else: print('[SKIP] IFC roundtrip: IfcOpenShell not installed in this runtime')
